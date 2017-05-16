@@ -29,7 +29,7 @@ id | name   | is_active | campaign_id | category
  2 | Height | True      | 1           | dimension
  3 | Length | False     | 1           | dimension
  4 | Color  | True      | 2           | color
- 5 | Size   | False     | 2           | ''
+ 5 | Size   | False     | 2           | `''`
 
 ## Scenarios
 How many default attachments (`values`) show up when `/entities/new` is accessed, depending on the value of `filter` in the following scenarios:
