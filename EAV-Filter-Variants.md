@@ -42,7 +42,7 @@ status | filter setting | context | current wq.app result | current wq.db result
 &cross; | `campaign_id={{campaign_id}}` | `{}`; `foo=bar` | none | [**error**](https://github.com/wq/wq.db/issues/66) | none
 &cross; | `campaign_id={{campaign_id}}&is_active=1` | `campaign_id=1` | attrs 1, 2 | none | attrs 1, 2
 &cross;?| `category=dimension` | any | attrs 1, 2, 3 ? | none? | attrs 1, 2, 3
-&cross;?| `category=''` | any | ? | none? | attr 5? None?
-&cross;?| `category={{category}}` | `category=` | ? | attr 5? | attr 5? None?
+&cross;?| `category=''` | any | attr 5? | none? | attr 5?
+&cross;?| `category={{category}}` | `category=` | ? | attr 5? | none? attr 5?
 &cross;?| `category={{category}}` | `{}`  | ? | none? | none?
 &cross;?| `is_active=0` | any | ? | none? | attrs 3, 5?
