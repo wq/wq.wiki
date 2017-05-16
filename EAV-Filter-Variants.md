@@ -44,5 +44,4 @@ status | filter setting | context | current wq.app result | current wq.db result
 &cross;?| `category=dimension` | any | attrs 1, 2, 3 ? | none? | attrs 1, 2, 3
 &cross;?| `category=''` | any | attr 5? | none? | attr 5?
 &cross;?| `category={{category}}` | `category=` | ? | attr 5? | none? attr 5?
-&cross;?| `category={{category}}` | `{}`  | ? | none? | none?
 &cross;?| `is_active=0` | any | ? | none? | attrs 3, 5?
