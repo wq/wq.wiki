@@ -5,7 +5,7 @@ See [wq/wq.db#66](https://github.com/wq/wq.db/issues/66) for background.
 ## Assumptions
 * Models named `Campaign`, `Entity`, `Attribute`, and `Value`
 * `Attribute` and `Entity` both have foreign keys pointing at `Campaign`
-* `Attribute` also has a boolean field `is_active` and possibly blank text field 'category'
+* `Attribute` also has a boolean field `is_active` and possibly blank text field `category`
 * A `ValueSerializer` subclassing `TypedAttachmentSerializer`, with `type_field` and `type_filter` set, producing the following configuration:
 
 ```javascript
