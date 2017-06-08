@@ -38,9 +38,9 @@ status | filter setting | context | current wq.app result | current wq.db result
 ---|---|---|---|---|---
 &check; | `{}` | any | all | all | all
 &check; | `campaign_id={{campaign_id}}` | `campaign_id=2` | attrs 4, 5 | attrs 4, 5 | attrs 4, 5
-&cross; | `is_active=1` | any | attrs 1,2,4? | none | attrs 1, 2, 4
+&check;? | `is_active=1` | any | attrs 1,2,4? | attrs 1, 2, 4 | attrs 1, 2, 4
 &cross; | `campaign_id={{campaign_id}}` | `{}`; `foo=bar` | none | [**error**](https://github.com/wq/wq.db/issues/66) | none
-&check; | `campaign_id={{campaign_id}}&is_active=1` | `campaign_id=1` | attrs 1, 2 | attrs 1,2 | attrs 1, 2
+&check;? | `campaign_id={{campaign_id}}&is_active=1` | `campaign_id=1` | attrs 1, 2 | attrs 1,2 | attrs 1, 2
 &cross;?| `category=dimension` | any | attrs 1, 2, 3 ? | none? | attrs 1, 2, 3
 &cross;?| `category=''` | any | attr 5? | none? | attr 5
 &cross;?| `category={{category}}` | `category=` | ? | attr 5? | none
